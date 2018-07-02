@@ -48,4 +48,9 @@ KL散度和JS散度度量的时候有一个问题：
 
 ## Wasserstein距离
 Wasserstein距离度量两个概率分布之间的距离，定义如下：  
-![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/Wasserstein.png)
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/Wasserstein.png)   
+Π(P1,P2)是P1和P2分布组合起来的所有可能的联合分布的集合。对于每一个可能的联合分布γ，可以从中采样(x,y)∼γ得到一个样本x和y，并计算出这对样本的距离||x−y||，所以可以计算该联合分布γ下，样本对距离的期望值E(x,y)∼γ[||x−y||]。在所有可能的联合分布中能够对这个期望值取到的下界infγ∼Π(P1,P2)E(x,y)∼γ[||x−y||]就是Wasserstein距离。
+
+直观上可以把E(x,y)∼γ[||x−y||]理解为在γ这个路径规划下把土堆P1挪到土堆P2所需要的消耗。而Wasserstein距离就是在最优路径规划下的最小消耗。所以Wesserstein距离又叫Earth-Mover距离。
+
+Wessertein距离相比KL散度和JS散度的优势在于：即使两个分布的支撑集没有重叠或者重叠非常少，仍然能反映两个分布的远近。而JS散度在此情况下是常量，KL散度可能无意义。
