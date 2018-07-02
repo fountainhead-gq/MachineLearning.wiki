@@ -24,16 +24,22 @@ entropy ([1/2,1/4,1/8,1/8]) #1.75
 
 ## 交叉熵
 交叉熵，用来衡量在给定的真实分布下，使用非真实分布指定的策略消除系统的不确定性所需要付出努力的大小。目的是让熵尽可能小。
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/entropy.png)
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/entropy-1.png)
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/entropy-2.png)
 
 ## KL散度(相对熵)
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/kl.png)  
 KL散度又称为相对熵，信息散度，信息增益。KL散度是是两个概率分布P和Q 差别的非对称性的度量。 KL散度是用来 度量使用基于Q的编码来编码来自P的样本平均所需的额外的位元数。 典型情况下，P表示数据的真实分布，Q表示数据的理论分布，模型分布，或P的近似分布。
 
 因为对数函数是凸函数，所以KL散度的值为非负数。有时会将KL散度称为KL距离，但它并不满足距离的性质：
 - KL散度不是对称的；
 - KL散度不满足三角不等式。
 
+
 ## JS散度
 
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/js.png)    
 JS散度度量了两个概率分布的相似度，基于KL散度的变体，解决了KL散度非对称的问题。一般地，JS散度是对称的，其取值是0到1之间。
 
 KL散度和JS散度度量的时候有一个问题：
@@ -41,4 +47,5 @@ KL散度和JS散度度量的时候有一个问题：
 
 
 ## Wasserstein距离
-Wasserstein距离度量两个概率分布之间的距离，定义如下：
+Wasserstein距离度量两个概率分布之间的距离，定义如下：  
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/Wasserstein.png)
