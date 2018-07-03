@@ -61,3 +61,5 @@ Wasserstein距离度量两个概率分布之间的距离，定义如下：
 Wessertein距离相比KL散度和JS散度的优势在于：即使两个分布的支撑集没有重叠或者重叠非常少，仍然能反映两个分布的远近。而JS散度在此情况下是常量，KL散度可能无意义。
 
 ## f散度
+![fdivergence](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/fdivergence.png)
+![fdivergence](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/fdivergence1.png)
