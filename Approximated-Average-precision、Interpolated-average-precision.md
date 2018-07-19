@@ -1,0 +1,1 @@
+Approximated Average precision、Interpolated average precision
