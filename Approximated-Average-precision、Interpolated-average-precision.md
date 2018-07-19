@@ -13,3 +13,8 @@ Approximated Average Precision的值
 通过计算可以看到，那些Recall值没有变化的地方（数值为0），对增加Average Precision值没有贡献。
 
 ## Interpolated Average Precision
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/inter-average-precision.png)
+
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/precision-recall1.png)
+![](https://github.com/fountainhead-gq/MachineLearning/blob/master/images/precision-recall2.png)
+很明显 Approximated Average Precision与精度曲线挨的很近，而使用Interpolated Average Precision算出的Average Precision值明显要比Approximated Average Precision的方法算出的要高。
